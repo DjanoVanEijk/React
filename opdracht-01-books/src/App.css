@@ -55,3 +55,11 @@ nav ul {
   margin: 0;
   padding: 0;
 }
+
+header a {
+  color: white;
+}
+
+header a.active {
+  text-decoration: underline;
+}
